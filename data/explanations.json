@@ -1,0 +1,8 @@
+{
+  "BTN_AKs_RAISE": "AK suited es una de las mejores manos. Desde el botón, debes subir siempre para construir el bote.",
+  "BB_77_CALL_vs_BTN": "Pares medios como 77 tienen buena equity contra un rango de steal desde el botón. Defiende tu ciega grande.",
+  "UTG_K9o_FOLD": "K9 offsuit está fuera del rango recomendado desde UTG. Demasiado débil para abrir.",
+  "BB_AKs_3BET_vs_UTG": "AK suited es lo suficientemente fuerte para hacer 3-bet contra un open desde UTG.",
+  "CO_QQ_CALL_vs_BTN_3bet": "QQ es marginal contra un 3-bet desde el botón. Call para trampotear.",
+  "default": "Recomendación basada en estrategia GTO 6-max."
+}
