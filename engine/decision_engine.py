@@ -1,6 +1,6 @@
 from .gto_loader import GTO_RANGES
 
-_POSITIONS_6MAX = ["UTG", "MP", "HJ", "CO", "BTN", "SB", "BB"]
+_POSITIONS_6MAX = ["UTG", "MP", "CO", "BTN", "SB", "BB"]
 
 # Obtienes las posiciones que actúan antes que el jugador
 def _get_positions_before(my_position: str) -> list:

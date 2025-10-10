@@ -10,7 +10,6 @@ from engine.explanation_engine import generate_explanation
 _POSITION_DISPLAY_TO_CODE = {
     "Under the Gun": "UTG",
     "Middle Position": "MP", 
-    "Hijack": "HJ",
     "Cut-off": "CO",
     "Button": "BTN",
     "Small Blind": "SB",
@@ -20,7 +19,7 @@ _POSITION_DISPLAY_TO_CODE = {
 # Mapeo inverso: abreviatura_interna → nombre_completo
 _POSITION_CODE_TO_DISPLAY = {v: k for k, v in _POSITION_DISPLAY_TO_CODE.items()}
 
-_POSITIONS_6MAX = ["UTG", "MP", "HJ", "CO", "BTN", "SB", "BB"]
+_POSITIONS_6MAX = ["UTG", "MP", "CO", "BTN", "SB", "BB"]
 
 class PokerExpertWindow(QMainWindow):
     def __init__(self):
@@ -77,17 +76,18 @@ class PokerExpertWindow(QMainWindow):
         # Separador
         self.main_layout.addWidget(QFrame(frameShape=QFrame.Shape.HLine))
         
-        # Resultados
+        # Resultados labels
         self.main_layout.addWidget(self.action_label)
         self.main_layout.addWidget(self.explanation_label)
         
         self.setCentralWidget(central)
 
+    # Poblar el combo de posiciones
     def _populate_positions(self):
         self.position_combo.addItems(_POSITIONS_6MAX)
 
+    # Actualizar rivales según posición seleccionada
     def _on_position_changed(self):
-        """Actualiza el contenedor de rivales según la posición seleccionada."""
         # Eliminar contenedor anterior si existe
         if self._villain_container is not None:
             self._villain_container.deleteLater()
